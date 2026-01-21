@@ -1,0 +1,27 @@
+{
+  "name": "stremio-fast-streams",
+  "version": "1.0.0",
+  "description": "Stremio addon for optimized fast streaming of movies, TV series, and anime",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js --launch"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "streaming",
+    "movies",
+    "tv",
+    "anime"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
